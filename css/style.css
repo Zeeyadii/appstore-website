@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif[G
+  margin: 0[G
+  padding: 0[G
+  line-height: 1.6[G
+}
+
+header {
+  background: #222[G
+  color: #fff[G
+  padding: 1rem 2rem[G
+}
+
+nav a {
+  color: #fff[G
+  margin-right: 15px[G
+  text-decoration: none[G
+  font-weight: bold[G
+}
+
+nav a:hover {
+  text-decoration: underline[G
+}
+
+main {
+  padding: 2rem[G
+  min-height: 70vh[G
+}
+
+.app-card {
+  border: 1px solid #ddd[G
+  padding: 1rem[G
+  margin-bottom: 1rem[G
+  border-radius: 5px[G
+}
+
+footer {
+  background: #f4f4f4[G
+  text-align: center[G
+  padding: 1rem[G
+  margin-top: 2rem[G
+}
+
+form {
+  display: flex[G
+  flex-direction: column[G
+  max-width: 400px[G
+  gap: 10px[G
+}
