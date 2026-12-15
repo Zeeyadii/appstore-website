@@ -1,49 +1,49 @@
 body {
-  font-family: Arial, sans-serif[G
-  margin: 0[G
-  padding: 0[G
-  line-height: 1.6[G
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
 }
 
 header {
-  background: #222[G
-  color: #fff[G
-  padding: 1rem 2rem[G
+  background: #222;
+  color: #fff;
+  padding: 1rem 2rem;
 }
 
 nav a {
-  color: #fff[G
-  margin-right: 15px[G
-  text-decoration: none[G
-  font-weight: bold[G
+  color: #fff;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
 nav a:hover {
-  text-decoration: underline[G
+  text-decoration: underline;
 }
 
 main {
-  padding: 2rem[G
-  min-height: 70vh[G
+  padding: 2rem;
+  min-height: 70vh;
 }
 
 .app-card {
-  border: 1px solid #ddd[G
-  padding: 1rem[G
-  margin-bottom: 1rem[G
-  border-radius: 5px[G
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 5px;
 }
 
 footer {
-  background: #f4f4f4[G
-  text-align: center[G
-  padding: 1rem[G
-  margin-top: 2rem[G
+  background: #f4f4f4;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
 }
 
 form {
-  display: flex[G
-  flex-direction: column[G
-  max-width: 400px[G
-  gap: 10px[G
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  gap: 10px;
 }
